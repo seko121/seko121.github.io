@@ -1,64 +1,165 @@
 <!doctype html>
 <html lang="en">
 <head>
-  <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width,initial-scale=1">
-  <meta name="color-scheme" content="dark">
-  <meta name="theme-color" content="#070a0f">
-  <title>Oktobot Privacy Policy</title>
-  <meta name="description" content="Privacy Policy for the Oktobot Android application.">
-  <link rel="canonical" href="https://seko121.github.io/oktobot/privacy.html">
-  <style>
-    :root{--bg:#070a0f;--card:#101620;--line:#263141;--text:#edf6ff;--muted:#a8b5c5;--cyan:#22c7df;--cyan2:#128da4}
-    *{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:radial-gradient(circle at 50% -10%,#12304a 0,transparent 34rem),var(--bg);color:var(--text);font:16px/1.72 system-ui,-apple-system,Segoe UI,Roboto,sans-serif}
-    header,main,footer{width:min(860px,calc(100% - 32px));margin:auto}header{padding:64px 0 24px}.brand{display:inline-flex;align-items:center;gap:10px;color:var(--cyan);font-weight:750;text-decoration:none}.mark{display:grid;place-items:center;width:34px;height:34px;border:1px solid #2e8290;border-radius:11px;background:#10242e}h1{font-size:clamp(2.25rem,8vw,4rem);line-height:1.05;margin:28px 0 12px;letter-spacing:-.04em}.lead{max-width:680px;color:var(--muted);font-size:1.1rem}.meta{display:flex;gap:10px;flex-wrap:wrap;margin-top:22px}.pill{border:1px solid var(--line);background:#0d141d;border-radius:999px;padding:6px 12px;color:#c8d6e5;font-size:.88rem}
-    .summary{margin:26px 0 18px;padding:20px;border:1px solid #225b66;border-radius:18px;background:linear-gradient(135deg,rgba(34,199,223,.12),rgba(16,22,32,.7))}.summary strong{color:#6ee9fa}.summary ul{margin-bottom:0}
-    nav{display:flex;gap:8px;flex-wrap:wrap;margin:20px 0 34px}nav a{color:#bcd0df;border:1px solid var(--line);border-radius:10px;padding:7px 11px;text-decoration:none;font-size:.9rem}nav a:hover{border-color:var(--cyan);color:var(--cyan)}
-    section{padding:24px 0;border-top:1px solid var(--line)}h2{font-size:1.35rem;margin:0 0 10px}h3{font-size:1rem;margin:20px 0 6px;color:#d9ebf4}p,li{color:var(--muted)}li+li{margin-top:7px}a{color:var(--cyan)}code{color:#9aeaf4;background:#111b25;border:1px solid var(--line);padding:2px 6px;border-radius:6px}.note{padding:14px 16px;border-left:3px solid var(--cyan2);background:var(--card);border-radius:0 10px 10px 0}.table-wrap{overflow:auto}table{border-collapse:collapse;width:100%;min-width:620px}th,td{text-align:left;vertical-align:top;border-bottom:1px solid var(--line);padding:12px 10px;color:var(--muted)}th{color:var(--text)}footer{padding:30px 0 60px;color:#8290a0;font-size:.9rem}.top{float:right;text-decoration:none}.danger{color:#ffb6b6}
-    @media(max-width:520px){header{padding-top:38px}ul{padding-left:22px}section{padding:20px 0}}
-  </style>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Oktobot Privacy Policy</title>
+<meta name="description" content="Privacy Policy for the Oktobot Android application.">
+<link rel="canonical" href="https://seko121.github.io/oktobot/privacy.html">
+<style>
+  :root { color-scheme: light dark; }
+  body {
+    max-width: 46rem; margin: 0 auto; padding: 2rem 1.25rem 5rem;
+    font: 16px/1.65 -apple-system, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+    color: #16181d; background: #fff;
+  }
+  @media (prefers-color-scheme: dark) { body { color: #e6e8ec; background: #101216; } }
+  h1 { font-size: 1.7rem; margin-bottom: .25rem; }
+  h2 { font-size: 1.12rem; margin-top: 2.2rem; }
+  .meta { opacity: .7; font-size: .9rem; margin-top: 0; }
+  table { border-collapse: collapse; width: 100%; margin: 1rem 0; font-size: .9rem; }
+  th, td { border: 1px solid rgba(128,128,128,.35); padding: .5rem .6rem; text-align: left; vertical-align: top; }
+  th { background: rgba(128,128,128,.12); }
+  .wrap { overflow-x: auto; }
+  code { font-size: .9em; }
+</style>
 </head>
 <body>
-  <header>
-    <a class="brand" href="./"><span class="mark">🐙</span> Oktobot</a>
-    <h1>Privacy Policy</h1>
-    <p class="lead">Oktobot is designed as an on-device AI client. This policy explains what stays on your phone, what may be sent to services you choose, and the controls available to you.</p>
-    <div class="meta"><span class="pill">Version 1.1</span><span class="pill">Last updated 30 August 2026</span><span class="pill">Android app</span></div>
-  </header>
-  <main>
-    <aside class="summary">
-      <strong>The short version</strong>
-      <ul>
-        <li>The Oktobot project does not operate a backend that receives your chats or files.</li>
-        <li>Your app data is stored locally. Cloud features send only the data needed to the provider you select.</li>
-        <li>Device Control is optional, restricted to apps you allow, and only activated for a requested task.</li>
-        <li>You can erase local data from Settings or by uninstalling the app.</li>
-      </ul>
-    </aside>
-    <nav aria-label="Policy sections"><a href="#controller">Who we are</a><a href="#local">Local data</a><a href="#third-parties">Third parties</a><a href="#device-control">Device control</a><a href="#permissions">Permissions</a><a href="#choices">Your choices</a></nav>
 
-    <section id="controller"><h2>1. Who we are</h2><p>Oktobot is an open-source project distributed under the Apache License 2.0. For privacy questions or reports, contact the maintainer through the <a href="https://github.com/seko121/oktobot-support/issues">public Oktobot support tracker</a>. Do not post API keys, private conversations, or other secrets in a public issue.</p></section>
+<h1>Oktobot Privacy Policy</h1>
+<p class="meta">Last updated: 2 September 2026 · Version 1.4</p>
 
-    <section id="local"><h2>2. Data stored on your device</h2><p>Depending on the features you use, Oktobot may store the following in its app-private storage:</p><ul><li>conversations, project chats, assistant memories, schedules, and preferences;</li><li>AI-provider configurations, API keys, OAuth access and refresh tokens;</li><li>the allowed-app list, approval rules, tool and skill settings;</li><li>files, artifacts, terminal data, downloaded local models, wake-word models, and voice settings;</li><li>diagnostic logs you explicitly export.</li></ul><p>Secrets use Android Keystore-backed encryption when it works on the device. On devices with a broken or incompatible Keystore, Oktobot may use an app-private compatibility store so that provider configuration remains usable. Root access, compromised devices, device backups, or physical access can weaken Android's protections.</p><p>Oktobot contains no analytics or crash-reporting SDK. A debug report is created only when you request one and remains local until you choose to share it.</p></section>
+<h2>1. Who we are</h2>
+<p>Oktobot is an independent project. There is no Oktobot account, and we operate no server that
+receives your conversations, files, or usage. Contact:
+<a href="https://github.com/seko121/oktobot-support/issues">github.com/seko121/oktobot-support/issues</a>.</p>
 
-    <section id="third-parties"><h2>3. Data sent to services you choose</h2><p>Oktobot supports local models and optional third-party services. When you choose a cloud feature, data is sent directly from your device to that service:</p><div class="table-wrap"><table><thead><tr><th>Feature</th><th>Data that may be sent</th><th>Recipient</th></tr></thead><tbody><tr><td>Cloud AI</td><td>Prompts, relevant conversation context, tool descriptions, and attachments</td><td>The AI provider or compatible endpoint you selected</td></tr><tr><td>Web search</td><td>Your search query and requested page URLs</td><td>Your configured search service and the websites opened</td></tr><tr><td>Cloud speech</td><td>Voice audio for STT, or response text for TTS</td><td>Your selected speech provider; Android's speech service may also use its provider's network service</td></tr><tr><td>Integrations</td><td>Content and identifiers needed for the action</td><td>The connected service, such as a messaging or automation provider</td></tr><tr><td>Cloud Phone Use</td><td>Filtered task context, visible interface text, and permitted screenshots</td><td>The Phone Use model provider you selected</td></tr></tbody></table></div><p>Local-model, local wake-word, and local speech options process their supported input on your device. Third-party processing is governed by that provider's terms and privacy policy. The Oktobot project does not receive, control, or retain those transfers.</p></section>
+<h2>2. The short version</h2>
+<p>Oktobot does not include a model. It connects to AI services <em>you</em> choose, using <em>your</em>
+API key, or a subscription you already hold with that provider, or it runs a model you download onto your phone. Your conversations,
+memories and settings are stored on your device. Whenever a feature needs a cloud service, your data
+goes to that company — not to us — and their privacy policy governs what they do with it.</p>
+<p>Oktobot contains no analytics SDK and no crash-reporting SDK.</p>
 
-    <section id="device-control"><h2>4. Device Control and Accessibility</h2><p>Device Control is optional and disabled unless you enable Android's Accessibility Service. Oktobot first tries supported Android intents, media controls, notifications, and its own browser tools. Accessibility is used only when a requested action requires reading or operating another app.</p><ul><li>The allowed-app list starts empty. You approve apps individually unless you deliberately enable “Allow all apps.”</li><li>While control is active, Oktobot displays a blue activity indicator and emergency stop control.</li><li>Outside a control operation, the service sets its event types to zero so Android does not deliver accessibility events to it.</li><li>Password fields and actively edited text are excluded. Likely one-time codes and Luhn-valid payment-card numbers are redacted on a best-effort basis.</li><li>Screenshots are refused when the accessibility tree exposes a password or actively edited field. High-priority banking notifications are excluded from notification reading.</li></ul><p class="note"><strong>These filters reduce risk but cannot guarantee that every sensitive value will be detected.</strong> Do not allow banking, payment, password-manager, health, or other sensitive apps. A local Phone Use model keeps processing on-device; a cloud Phone Use model may receive the filtered data described above.</p></section>
+<h2>3. What stays on your device</h2>
+<p>Conversations, saved memories, settings, the list of apps you allow Phone Control to use, files
+Oktobot creates, the Linux sandbox, downloaded on-device models, and your API keys and provider
+tokens are stored in Oktobot's private storage on your phone.</p>
+<p>API keys and tokens are encrypted using Android's hardware-backed keystore. If a device's keystore
+cannot encrypt them, Oktobot refuses to save the key rather than storing it unprotected, and tells
+you so.</p>
+<p>Deleting a conversation, deleting a memory, removing a provider, clearing the app's data, or
+uninstalling Oktobot removes the corresponding data from your device.</p>
 
-    <section id="permissions"><h2>5. Android permissions</h2><div class="table-wrap"><table><thead><tr><th>Permission or access</th><th>Why it is used</th></tr></thead><tbody><tr><td>Microphone</td><td>Voice input, voice calls, and optional wake-word listening</td></tr><tr><td>Accessibility</td><td>Optional control of apps you approve when no direct Android method is available</td></tr><tr><td>Display over other apps</td><td>Floating assistant, visible activity indicator, and emergency stop button</td></tr><tr><td>Notifications / notification access</td><td>Task status, calls, optional reading or replying, and media-session control</td></tr><tr><td>Camera and files</td><td>Only for photos, attachments, file work, imports, exports, and backups you request; system pickers are preferred</td></tr><tr><td>Contacts, calendar, phone, or location</td><td>Requested only when a feature that needs that capability is used</td></tr></tbody></table></div><p>You may deny optional permissions. Features that depend on them will be unavailable, but ordinary chat and locally supported tools can still work.</p></section>
+<h2>4. What leaves your device, and where it goes</h2>
+<p>Everything in this section happens because you asked for it, either directly or by turning a
+feature on. Nothing here is sent to us.</p>
 
-    <section id="backups"><h2>6. Backups and exported data</h2><p>If you create an Oktobot backup, you choose whether it contains chats, memories, and provider credentials. Backups containing protected data are password-encrypted and saved to the location you select. You are responsible for protecting the backup file and password. Files shared through Android or another app are then governed by that destination's privacy practices.</p></section>
+<div class="wrap">
+<table>
+  <tr><th>Data</th><th>Sent when</th><th>Sent to</th><th>Optional</th></tr>
+  <tr><td>Your messages, prompts and attachments</td><td>You send a message to a cloud model</td><td>The AI provider you configured</td><td>Not for cloud models — choose an on-device model to avoid it</td></tr>
+  <tr><td>Saved memories</td><td>Included in the prompt so the assistant remembers context</td><td>The AI provider you configured</td><td>Yes — memory can be turned off, and entries deleted</td></tr>
+  <tr><td>Search queries</td><td>The assistant searches the web</td><td>Your chosen search provider (DuckDuckGo by default, or Brave, Tavily, Google Custom Search)</td><td>Yes</td></tr>
+  <tr><td>Voice audio or transcripts</td><td>You use voice input or a voice call</td><td>Nothing leaves the device with on-device recognition; a cloud speech provider receives it if you select one</td><td>Yes</td></tr>
+  <tr><td>Text to be spoken</td><td>The assistant speaks a reply</td><td>Your chosen text-to-speech provider</td><td>Yes</td></tr>
+  <tr><td>Screen text and screenshots</td><td>Phone Control is running a task</td><td>The Phone Control model you chose. An on-device model keeps them on your phone</td><td>Yes — Phone Control is off by default</td></tr>
+  <tr><td>Contacts, SMS, notifications, clipboard</td><td>A task you gave needs them, through a tool</td><td>The AI provider you configured</td><td>Yes</td></tr>
+  <tr><td>Files you attach</td><td>You attach a file to a message</td><td>The AI provider you configured</td><td>Yes</td></tr>
+  <tr><td>Installed app names</td><td>Cached at startup so the assistant can open apps you ask for</td><td>The AI provider, when a task needs it</td><td>Yes</td></tr>
+  <tr><td>Device information (model, Android version, language)</td><td>Included as context</td><td>The AI provider you configured</td><td>Yes</td></tr>
+  <tr><td>Data an integration needs</td><td>You connect and use an MCP server or Composio connector</td><td>That service</td><td>Yes</td></tr>
+  <tr><td>Messages you send through a chat channel</td><td>You link Telegram or Discord</td><td>That platform</td><td>Yes</td></tr>
+  <tr><td>Web page requests</td><td>You browse in the in-app browser</td><td>The websites you visit, which receive your IP address</td><td>Yes</td></tr>
+  <tr><td>API keys and tokens</td><td>Authenticating a request</td><td>Only the provider that issued them</td><td>Required for cloud providers</td></tr>
+</table>
+</div>
 
-    <section id="retention"><h2>7. Retention and deletion</h2><p>Local data remains until you delete it, use <strong>Settings → Erase all my data</strong>, clear the app's storage, or uninstall Oktobot. Deleting local data cannot delete copies already sent to a third-party provider; use that provider's controls for those copies.</p></section>
+<p>We have no visibility into or control over what these providers do with what they receive. Please
+read the privacy policy of each service you connect.</p>
 
-    <section id="choices"><h2>8. Your choices and rights</h2><p>You can review or remove conversations, memories, schedules, allowed apps, providers, tools, and permissions in the app. Depending on your location, privacy law may provide rights of access, correction, deletion, restriction, portability, objection, or complaint. Because the project does not receive your app content, these rights are normally exercised directly on your device or with the third-party provider that received the data.</p></section>
+<h2>5. Phone Control and accessibility</h2>
+<p>Oktobot can carry out tasks by operating apps on your screen through Android's accessibility
+service. Oktobot is not a general accessibility tool; this exists so the assistant can act for you.</p>
+<ul>
+  <li>The feature is off until you enable it, and you must read a dedicated disclosure screen and
+      confirm before Android's accessibility settings ever open — there is no way to skip it.</li>
+  <li>The list of apps it may control starts empty. You add apps yourself. An explicit
+      "allow all apps" option exists and is off by default.</li>
+  <li>Accessibility events are delivered — and accessibility actions and screenshots are permitted
+      — only while a task is actually running under an active Phone Control session. Outside of
+      that, Oktobot receives no screen events and cannot act on the screen at all.</li>
+  <li>Each task is boxed in before it starts: the goal, the app it may touch, and what it's allowed
+      to do are fixed for that task and cannot be widened while it runs.</li>
+  <li>A coloured indicator is shown while it works, and a stop control is always available,
+      including a Quick Settings tile; stopping a task immediately ends its session and permissions.</li>
+  <li>Password fields and text you are actively typing are removed before anything is sent — including
+      to Oktobot's own tools, not only to a model. Oktobot also attempts to redact one-time codes and
+      valid card numbers. This is a best-effort filter and is not guaranteed to catch everything.</li>
+  <li>Screenshots are refused when a password or active text field is on screen.</li>
+  <li>High-priority banking notifications are excluded from notification reading.</li>
+  <li>If you select a cloud model for this feature, filtered screen text and permitted screenshots
+      are sent to that provider. An on-device model keeps them on your phone.</li>
+  <li>Actions that could matter — sending something, paying for something, deleting something — ask
+      for your confirmation each time; that check cannot be turned into a standing "always allow".</li>
+</ul>
 
-    <section id="children"><h2>9. Children</h2><p>Oktobot is not directed to children under 16, and the project does not knowingly collect personal information from children.</p></section>
+<h2>6. The in-app browser</h2>
+<p>Oktobot includes a browser engine (Mozilla GeckoView) so the assistant can open and read pages.
+Cookies, cache and browsing history from that browser are stored on your device. Sites you visit
+receive your IP address and whatever they normally collect. Oktobot does not configure the engine to
+send crash reports or telemetry to Mozilla.</p>
 
-    <section id="security"><h2>10. Security</h2><p>No software can guarantee absolute security. Keep Android updated, use a device lock, avoid installing untrusted builds, review approval settings, and never publish credentials in logs or bug reports. The source code is available for inspection at <a href="https://github.com/seko121/oktobot">github.com/seko121/oktobot</a>.</p></section>
+<h2>7. The Linux sandbox</h2>
+<p>Oktobot can download and run a small Linux environment, including packages you install, inside
+its own private storage. It has no access to your personal files.</p>
+<p>The Linux runtime, its base system, and on-device AI models are checked against a cryptographic
+checksum after download and before use; a file that fails this check is deleted, not run.</p>
 
-    <section id="changes"><h2>11. Changes to this policy</h2><p>The app stores the policy version and acceptance time locally. Material changes may require renewed acceptance. The current public version will remain available at this URL.</p></section>
-  </main>
-  <footer><a class="top" href="#top">Back to top ↑</a>© 2026 Oktobot · <a href="./">Home</a> · <a href="https://github.com/seko121/oktobot">Source</a></footer>
+<h2>8. Diagnostic reports</h2>
+<p>Oktobot can produce a diagnostic file for troubleshooting. Before it is written, the contents are
+filtered to remove message text, screen content, and credentials such as authorisation headers and
+API keys. Nothing is sent anywhere automatically — the file only leaves your device if you choose to
+share it. Please still review it before sending it to anyone.</p>
+
+<h2>9. Permissions</h2>
+<p>Oktobot requests a permission only when you use the feature that needs it, and the app keeps
+working if you decline.</p>
+<ul>
+  <li><strong>Microphone</strong> — voice input, voice calls, and the optional wake word.</li>
+  <li><strong>Contacts</strong> — so you can say "message Ahmed" instead of typing a number.</li>
+  <li><strong>SMS (read only)</strong> — reading messages when you ask. Android grants this only to
+      your device's default digital assistant, and Oktobot checks that it still holds that role
+      every single time it reads. It cannot send SMS.</li>
+  <li><strong>Notifications</strong> — showing task and call status.</li>
+  <li><strong>Notification access</strong> — optional reading, replying and dismissing.</li>
+  <li><strong>Display over other apps</strong> — the floating assistant, the activity indicator and
+      the stop control.</li>
+  <li><strong>Accessibility</strong> — optional, see section 5.</li>
+  <li><strong>Battery optimisation</strong> — optional; improves background reliability.</li>
+</ul>
+<p>Oktobot does not request access to all files on your device, your location, your camera, your call
+log, or the ability to send SMS or install apps.</p>
+
+<h2>10. Children</h2>
+<p>Oktobot is not directed to children under 16, and we knowingly collect no data from them.</p>
+
+<h2>11. Your rights and choices</h2>
+<p>Because we receive none of your data, you exercise most rights directly: delete conversations and
+memories in the app, remove providers, clear app data, or uninstall. For data already sent to a
+provider you connected, contact that provider — they are the controller of it. Depending on where
+you live, data-protection law may give you rights of access, correction, deletion, restriction,
+portability and objection, and the right to complain to a supervisory authority.</p>
+
+<h2>12. Security</h2>
+<p>Connections to the AI providers and other services you configure use encrypted transport (TLS).
+No software can guarantee absolute security. Keep Android updated, use a device lock, install
+Oktobot only from a trusted source, review what you have allowed in Settings, and remove providers
+you no longer use.</p>
+
+<h2>13. Changes</h2>
+<p>If this policy changes materially, the app will ask you to accept the new version. The version
+you accepted and when is recorded on your device.</p>
+
 </body>
 </html>
