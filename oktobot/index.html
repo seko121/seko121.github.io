@@ -601,6 +601,37 @@
     </div>
   </div>
 
+  <!-- ─── INTERACTIVE DEMO ─── -->
+  <section class="demo-interactive-section">
+    <div class="section-header">
+      <h2 data-i18n="demo_interactive_title">Try the App &mdash; No Download Needed</h2>
+      <p data-i18n="demo_interactive_sub">Click through the real UI. This is what Oktobot looks like on your phone.</p>
+    </div>
+    <div class="demo-interactive-wrap">
+      <iframe src="demo.html" class="demo-iframe" title="Oktobot interactive UI demo" loading="lazy" sandbox="allow-scripts"></iframe>
+    </div>
+    <p style="text-align:center;margin-top:16px;font-size:13px;color:var(--text-muted);" data-i18n="demo_interactive_hint">Interactive prototype &mdash; tap buttons, switch tabs, explore screens</p>
+  </section>
+
+  <!-- ─── DEMO VIDEOS ─── -->
+  <section class="demo-section">
+    <div class="demo-inner">
+      <div class="section-header">
+        <h2 data-i18n="demo_video_title">See Oktobot in Action</h2>
+      </div>
+      <div class="demo-grid">
+        <div class="demo-card">
+          <video src="web-research.mp4" autoplay muted loop playsinline controls preload="metadata"></video>
+          <div class="demo-card-title" data-i18n="demo_card1_title">Web Research, Answered in a Table</div>
+        </div>
+        <div class="demo-card">
+          <video src="phone-control.mp4" autoplay muted loop playsinline controls preload="metadata"></video>
+          <div class="demo-card-title" data-i18n="demo_card2_title">Phone Control: Search Instagram</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
   <!-- ─── HOW IT WORKS ─── -->
   <section class="how-it-works">
     <div class="section-header">
@@ -882,10 +913,10 @@
         demo_interactive_title: "Try the App \u2014 No Download Needed",
         demo_interactive_sub: "Click through the real UI. This is what Oktobot looks like on your phone.",
         demo_interactive_hint: "Interactive prototype \u2014 tap buttons, switch tabs, explore screens",
-        demo_video_title: "See Gemma 4 Control a Phone",
+        demo_video_title: "See Oktobot in Action",
         demo_hardware_note: "<strong>Note:</strong> These demos were recorded on a CPU-only phone with no GPU acceleration. On phones with GPU (Pixel 8+, Galaxy S24, Dimensity 9200+), performance is significantly faster. First inference warmup is ~45s on CPU, much less on GPU.",
-        demo_card1_title: "Send a WhatsApp Message via AI",
-        demo_card2_title: "Automatic Reply Mode",
+        demo_card1_title: "Web Research, Answered in a Table",
+        demo_card2_title: "Phone Control: Search Instagram",
         how_title: "How It Works",
         step1_title: "Install the APK",
         step1_desc: "Install the APK once. Local mode downloads a 2.6 GB model on first launch. No account is needed for Local mode.",
@@ -962,10 +993,10 @@
         demo_interactive_title: "جرّب التطبيق — بدون تحميل",
         demo_interactive_sub: "تصفّح الواجهة الحقيقية. هكذا يبدو Oktobot على هاتفك.",
         demo_interactive_hint: "نموذج تفاعلي — اضغط الأزرار، بدّل التبويبات، واستكشف الشاشات",
-        demo_video_title: "شاهد Gemma 4 يتحكم في هاتف",
+        demo_video_title: "شاهد Oktobot أثناء العمل",
         demo_hardware_note: "<strong>ملحوظة:</strong> سُجّلت هذه العروض على هاتف يعمل بالمعالج فقط دون تسريع رسومي. على الهواتف ذات المعالج الرسومي (Pixel 8+ وGalaxy S24 وDimensity 9200+) يكون الأداء أسرع بكثير. أول تشغيل يستغرق نحو 45 ثانية على المعالج، وأقل بكثير على المعالج الرسومي.",
-        demo_card1_title: "إرسال رسالة واتساب بالذكاء الاصطناعي",
-        demo_card2_title: "وضع الرد التلقائي",
+        demo_card1_title: "بحث على الويب، وإجابة في جدول",
+        demo_card2_title: "التحكم في الهاتف: بحث في إنستغرام",
         how_title: "كيف يعمل",
         step1_title: "ثبّت ملف APK",
         step1_desc: "ثبّت ملف APK مرة واحدة. الوضع المحلي يحمّل نموذجاً بحجم 2.6 غيغابايت عند أول تشغيل. لا حاجة إلى حساب في الوضع المحلي.",
@@ -1042,10 +1073,10 @@
         demo_interactive_title: "App \u0906\u091C\u093C\u092E\u093E\u090F\u0902 \u2014 Download \u0915\u0940 \u091C\u093C\u0930\u0942\u0930\u0924 \u0928\u0939\u0940\u0902",
         demo_interactive_sub: "\u0905\u0938\u0932\u0940 UI \u0915\u094B click \u0915\u0930\u0915\u0947 \u0926\u0947\u0916\u0947\u0902\u0964 \u092F\u0939\u0940 Oktobot \u0906\u092A\u0915\u0947 \u092B\u093C\u094B\u0928 \u092A\u0930 \u0926\u093F\u0916\u0924\u093E \u0939\u0948\u0964",
         demo_interactive_hint: "Interactive prototype \u2014 buttons \u0926\u092C\u093E\u090F\u0902, tabs \u092C\u0926\u0932\u0947\u0902, screens explore \u0915\u0930\u0947\u0902",
-        demo_video_title: "\u0926\u0947\u0916\u0947\u0902 Gemma 4 \u092B\u093C\u094B\u0928 \u0915\u094B \u0915\u0948\u0938\u0947 control \u0915\u0930\u0924\u093E \u0939\u0948",
+        demo_video_title: "Oktobot को काम करते देखें",
         demo_hardware_note: "<strong>\u0928\u094B\u091F:</strong> \u092F\u0947 demos \u090F\u0915 CPU-only \u092B\u093C\u094B\u0928 \u092A\u0930 record \u0915\u093F\u090F \u0917\u090F \u0939\u0948\u0902 \u091C\u093F\u0938\u092E\u0947\u0902 \u0915\u094B\u0908 GPU acceleration \u0928\u0939\u0940\u0902 \u0925\u093E\u0964 GPU \u0935\u093E\u0932\u0947 \u092B\u093C\u094B\u0928 (Pixel 8+, Galaxy S24, Dimensity 9200+) \u092A\u0930 performance \u0915\u093E\u092B\u093C\u0940 \u0924\u0947\u091C\u093C \u0939\u094B\u0924\u0940 \u0939\u0948\u0964 CPU \u092A\u0930 \u092A\u0939\u0932\u0940 \u092C\u093E\u0930 inference warmup \u092E\u0947\u0902 ~45 \u0938\u0947\u0915\u0902\u0921 \u0932\u0917\u0924\u0947 \u0939\u0948\u0902, GPU \u092A\u0930 \u092C\u0939\u0941\u0924 \u0915\u092E\u0964",
-        demo_card1_title: "AI \u0938\u0947 WhatsApp Message \u092D\u0947\u091C\u0947\u0902",
-        demo_card2_title: "Automatic Reply Mode",
+        demo_card1_title: "वेब रिसर्च, तालिका में उत्तर",
+        demo_card2_title: "फ़ोन नियंत्रण: Instagram खोज",
         how_title: "\u092F\u0939 \u0915\u0948\u0938\u0947 \u0915\u093E\u092E \u0915\u0930\u0924\u093E \u0939\u0948",
         step1_title: "APK Install \u0915\u0930\u0947\u0902",
         step1_desc: "APK install \u0915\u0930\u0947\u0902\u0964 Local mode \u092A\u0939\u0932\u0947 launch \u092A\u0930 2.6 GB model download \u0915\u0930\u0947\u0917\u093E\u0964 Local mode \u0915\u0947 \u0932\u093F\u090F account \u0915\u0940 \u091C\u093C\u0930\u0942\u0930\u0924 \u0928\u0939\u0940\u0902 \u0939\u0948\u0964",
@@ -1122,10 +1153,10 @@
         demo_interactive_title: "\u30C0\u30A6\u30F3\u30ED\u30FC\u30C9\u4E0D\u8981\u3067\u30A2\u30D7\u30EA\u3092\u8A66\u3059",
         demo_interactive_sub: "\u5B9F\u969B\u306E UI \u3092\u30AF\u30EA\u30C3\u30AF\u3057\u3066\u4F53\u9A13\u3067\u304D\u307E\u3059\u3002\u3053\u308C\u304C\u30B9\u30DE\u30DB\u4E0A\u306E Oktobot \u306E\u753B\u9762\u3067\u3059\u3002",
         demo_interactive_hint: "\u30A4\u30F3\u30BF\u30E9\u30AF\u30C6\u30A3\u30D6\u30D7\u30ED\u30C8\u30BF\u30A4\u30D7 \u2014 \u30DC\u30BF\u30F3\u3092\u30BF\u30C3\u30D7\u3057\u3066\u30BF\u30D6\u3092\u5207\u308A\u66FF\u3048\u3001\u5404\u753B\u9762\u3092\u78BA\u8A8D\u3067\u304D\u307E\u3059",
-        demo_video_title: "Gemma 4 \u304C\u30B9\u30DE\u30DB\u3092\u64CD\u4F5C\u3059\u308B\u69D8\u5B50",
+        demo_video_title: "Oktobotの実際の動作を見る",
         demo_hardware_note: "<strong>\u6CE8\u610F\uFF1A</strong>\u3053\u306E\u30C7\u30E2\u306F GPU \u30A2\u30AF\u30BB\u30E9\u30EC\u30FC\u30B7\u30E7\u30F3\u306A\u3057\u306E CPU \u306E\u307F\u306E\u30B9\u30DE\u30DB\u3067\u9332\u753B\u3055\u308C\u307E\u3057\u305F\u3002GPU \u642D\u8F09\u30B9\u30DE\u30DB\uFF08Pixel 8+\u3001Galaxy S24\u3001Dimensity 9200+\uFF09\u3067\u306F\u52D5\u4F5C\u304C\u5927\u5E45\u306B\u901F\u304F\u306A\u308A\u307E\u3059\u3002CPU \u3067\u306E\u6700\u521D\u306E\u63A8\u8AD6\u30A6\u30A9\u30FC\u30E0\u30A2\u30C3\u30D7\u306F\u7D04 45 \u79D2\u304B\u304B\u308A\u307E\u3059\u304C\u3001GPU \u3067\u306F\u3082\u3063\u3068\u77ED\u304F\u306A\u308A\u307E\u3059\u3002",
-        demo_card1_title: "AI \u7D4C\u7531\u3067 WhatsApp \u30E1\u30C3\u30BB\u30FC\u30B8\u3092\u9001\u4FE1",
-        demo_card2_title: "\u81EA\u52D5\u8FD4\u4FE1\u30E2\u30FC\u30C9",
+        demo_card1_title: "ウェブ調査を表で回答",
+        demo_card2_title: "スマホ操作：Instagram検索",
         how_title: "\u4F7F\u3044\u65B9",
         step1_title: "APK \u3092\u30A4\u30F3\u30B9\u30C8\u30FC\u30EB",
         step1_desc: "APK \u3092\u30A4\u30F3\u30B9\u30C8\u30FC\u30EB\u3059\u308B\u3068\u3001Local mode \u3067\u306F\u521D\u56DE\u8D77\u52D5\u6642\u306B 2.6 GB \u306E\u30E2\u30C7\u30EB\u3092\u30C0\u30A6\u30F3\u30ED\u30FC\u30C9\u3057\u307E\u3059\u3002Local mode \u306B\u30A2\u30AB\u30A6\u30F3\u30C8\u306F\u5FC5\u8981\u3042\u308A\u307E\u305B\u3093\u3002",
@@ -1202,10 +1233,10 @@
         demo_interactive_title: "App ausprobieren \u2014 kein Download n\u00F6tig",
         demo_interactive_sub: "Klick dich durch die echte UI. So sieht Oktobot auf deinem Handy aus.",
         demo_interactive_hint: "Interaktiver Prototyp \u2014 Buttons tippen, Tabs wechseln, Screens erkunden",
-        demo_video_title: "Gemma 4 steuert ein Handy",
+        demo_video_title: "Oktobot in Aktion sehen",
         demo_hardware_note: "<strong>Hinweis:</strong> Diese Demos wurden auf einem Handy ohne GPU-Beschleunigung aufgenommen, rein auf CPU. Auf Handys mit GPU (Pixel 8+, Galaxy S24, Dimensity 9200+) l\u00E4uft es deutlich schneller. Der erste Inference-Start dauert auf CPU ca. 45 Sekunden, auf GPU deutlich weniger.",
-        demo_card1_title: "WhatsApp-Nachricht per KI senden",
-        demo_card2_title: "Automatischer Antwortmodus",
+        demo_card1_title: "Webrecherche, als Tabelle beantwortet",
+        demo_card2_title: "Handy-Steuerung: Instagram-Suche",
         how_title: "So funktioniert es",
         step1_title: "APK installieren",
         step1_desc: "APK installieren. Im lokalen Modus wird beim ersten Start ein 2,6-GB-Modell geladen. F\u00FCr den lokalen Modus ist kein Account n\u00F6tig.",
@@ -1282,10 +1313,10 @@
         demo_interactive_title: "\u76F4\u63A5\u8A66\u7528 \u2014 \u5514\u9700\u8981 download",
         demo_interactive_sub: "Click \u4E0B\u771F\u5BE6 UI\uFF0C\u5462\u500B\u5C31\u4FC2 Oktobot \u55BA\u4F60\u624B\u6A5F\u4E0A\u5605\u6A23\u5B50\u3002",
         demo_interactive_hint: "\u4E92\u52D5 prototype \u2014 tap \u6309\u9215\u3001\u5207\u63DB\u9801\u9762\u3001\u63A2\u7D22\u5404\u500B\u756B\u9762",
-        demo_video_title: "\u777E Gemma 4 \u9EDE\u6A23\u63A7\u5236\u624B\u6A5F",
+        demo_video_title: "觀看 Oktobot 實際運作",
         demo_hardware_note: "<strong>\u5099\u6CE8\uFF1A</strong>\u5462\u5572 demo \u4FC2\u55BA\u5187 GPU \u52A0\u901F\u5605 CPU-only \u624B\u6A5F\u4E0A\u9304\u88FD\u5605\u3002\u6709 GPU \u5605\u624B\u6A5F\uFF08Pixel 8+\u3001Galaxy S24\u3001Dimensity 9200+\uFF09\u901F\u5EA6\u5FEB\u597D\u591A\u3002CPU \u6A21\u5F0F\u7B2C\u4E00\u6B21 warmup \u5927\u7D04\u9700\u8981 45 \u79D2\uFF0CGPU \u6A21\u5F0F\u5FEB\u5F97\u591A\u3002",
-        demo_card1_title: "\u7528 AI \u767C\u9001 WhatsApp \u8A0A\u606F",
-        demo_card2_title: "\u81EA\u52D5\u56DE\u8986\u6A21\u5F0F",
+        demo_card1_title: "網路研究，以表格回答",
+        demo_card2_title: "手機控制：搜尋 Instagram",
         how_title: "\u9EDE\u6A23\u904B\u4F5C",
         step1_title: "\u5B89\u88DD APK",
         step1_desc: "install APK \u4E00\u6B21\uFF0C\u7B2C\u4E00\u6B21\u958B Local mode \u6703\u81EA\u52D5\u4E0B\u8F09 2.6 GB \u6A21\u578B\u3002\u672C\u5730\u6A21\u5F0F\u5514\u9700\u8981\u5E33\u6236\u3002",
