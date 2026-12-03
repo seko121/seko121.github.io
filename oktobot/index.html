@@ -8,6 +8,7 @@
   <meta name="description" content="Oktobot is an open-source Android app for AI phone automation. Run Gemma 4 on-device in Local mode or connect optional cloud models for harder tasks." />
   <meta name="keywords" content="Oktobot, Oktobot, Poke Claw, Pocket Claw, on-device AI, Android automation, Gemma 4, local LLM, phone agent, AI phone control app, offline AI assistant Android, run LLM on phone, private AI Android, AI auto reply WhatsApp, open source phone automation" />
   <link rel="canonical" href="https://seko121.github.io/oktobot/" />
+  <link rel="icon" type="image/png" href="oktobot.png" />
 
   <!-- Open Graph -->
   <meta property="og:title" content="Oktobot — Local-First AI Phone Automation for Android" />
@@ -33,7 +34,7 @@
     "applicationCategory": "UtilitiesApplication",
     "description": "Open-source Android AI phone automation with Local mode via Gemma 4 and optional cloud models.",
     "offers": { "@type": "Offer", "price": "0", "priceCurrency": "USD" },
-    "downloadUrl": "https://github.com/seko121/oktobot/releases/latest",
+    "downloadUrl": "https://github.com/seko121/oktobot-releases/releases/latest",
     "softwareVersion": "0.5.1",
     "license": "https://opensource.org/licenses/Apache-2.0",
     "author": { "@type": "Person", "name": "seko121", "url": "https://github.com/seko121" }
@@ -108,7 +109,7 @@
 
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;700&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400&display=swap" rel="stylesheet" />
+  <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;700&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400&family=Noto+Sans+Arabic:wght@400;500;600;700&display=swap" rel="stylesheet" />
   <style>
     *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
 
@@ -539,6 +540,8 @@
       color: var(--text-muted);
       user-select: none;
     }
+    html[dir="rtl"] body { font-family: 'Noto Sans Arabic', 'Inter', sans-serif; }
+    html[dir="rtl"] .nav-brand, html[dir="rtl"] .btn { font-family: 'Noto Sans Arabic', 'Space Grotesk', sans-serif; }
   </style>
 </head>
 <body>
@@ -546,13 +549,13 @@
   <!-- ─── NAV ─── -->
   <nav id="navbar">
     <a href="#" class="nav-brand">
-      <img src="sikoclaw.png" alt="Oktobot" style="width:28px;height:28px;border-radius:6px;" /> <span>Oktobot</span>
+      <img src="oktobot.png" alt="Oktobot" style="width:28px;height:28px;border-radius:6px;" /> <span>Oktobot</span>
     </a>
     <div class="nav-actions">
-      <a href="https://github.com/seko121/oktobot/releases/latest" class="btn btn-primary" target="_blank" rel="noopener" data-goatcounter-click="nav-download" data-i18n="nav_download">
+      <a href="https://github.com/seko121/oktobot-releases/releases/latest" class="btn btn-primary" target="_blank" rel="noopener" data-goatcounter-click="nav-download" data-i18n="nav_download">
         Download APK
       </a>
-      <a href="https://github.com/seko121/oktobot" class="btn btn-star" target="_blank" rel="noopener" data-goatcounter-click="nav-star" data-i18n="nav_star">
+      <a href="https://github.com/seko121/oktobot-releases" class="btn btn-star" target="_blank" rel="noopener" data-goatcounter-click="nav-star" data-i18n="nav_star">
         &#11088; Star on GitHub
       </a>
     </div>
@@ -561,6 +564,8 @@
   <!-- ─── LANGUAGE SWITCHER ─── -->
   <div class="lang-bar">
     <button class="lang-btn active" data-lang="en" onclick="switchLang('en')">EN</button>
+    <span class="lang-sep">|</span>
+    <button class="lang-btn" data-lang="ar" onclick="switchLang('ar')">العربية</button>
     <span class="lang-sep">|</span>
     <button class="lang-btn" data-lang="hi" onclick="switchLang('hi')">&#2361;&#2367;&#2344;&#2381;&#2342;&#2368;</button>
     <span class="lang-sep">|</span>
@@ -579,17 +584,17 @@
         AI that can auto-reply to WhatsApp, search YouTube, open email, and handle phone tasks. Run it locally on your phone, or connect optional cloud models for harder tasks.
       </p>
       <div class="hero-actions">
-        <a href="https://github.com/seko121/oktobot/releases/latest" class="btn btn-primary" target="_blank" rel="noopener" data-goatcounter-click="hero-download" data-i18n="hero_download">
+        <a href="https://github.com/seko121/oktobot-releases/releases/latest" class="btn btn-primary" target="_blank" rel="noopener" data-goatcounter-click="hero-download" data-i18n="hero_download">
           Download APK
         </a>
-        <a href="https://github.com/seko121/oktobot" class="btn btn-star" target="_blank" rel="noopener" data-goatcounter-click="hero-star" data-i18n="hero_star">
+        <a href="https://github.com/seko121/oktobot-releases" class="btn btn-star" target="_blank" rel="noopener" data-goatcounter-click="hero-star" data-i18n="hero_star">
           &#11088; Star on GitHub
         </a>
       </div>
       <p class="hero-note" data-i18n="hero_note">Apache 2.0 &bull; Direct APK &bull; Android 9+ &bull; Local mode available</p>
       <div class="social-proof">
-        <a href="https://github.com/seko121/oktobot" target="_blank" rel="noopener">
-          <img src="https://img.shields.io/github/stars/seko121/oktobot?style=social" alt="GitHub stars" />
+        <a href="https://github.com/seko121/oktobot-releases" target="_blank" rel="noopener">
+          <img src="https://img.shields.io/github/stars/seko121/oktobot-releases?style=social" alt="GitHub stars" />
         </a>
         <span class="social-proof-text" data-i18n="social_proof">335 upvotes on r/LocalLLaMA</span>
       </div>
@@ -793,11 +798,11 @@
   <div class="tech-strip">
     <div class="tech-strip-grid">
       <div>
-        <span class="tech-stat-number" id="star-count">411+</span>
+        <span class="tech-stat-number" id="star-count">9+</span>
         <span class="tech-stat-label" data-i18n="stat_stars">GitHub Stars</span>
       </div>
       <div>
-        <span class="tech-stat-number" id="fork-count">55+</span>
+        <span class="tech-stat-number" id="fork-count">2+</span>
         <span class="tech-stat-label" data-i18n="stat_forks">Forks</span>
       </div>
       <div>
@@ -819,7 +824,7 @@
     <div class="story-inner">
       <p data-i18n="story_p1">Gemma 4 launched on a Tuesday. By Thursday I had a working app that uses it to control a phone. Two all-nighters, one person, and a lot of Claude Code.</p>
       <p data-i18n="story_p2">I searched for months before building this. Most open-source phone automation projects I found either depend on cloud LLMs, rely heavily on screenshot vision, or are harder to install and ship. Oktobot focuses on local-first execution against the live accessibility tree, with optional cloud support when needed.</p>
-      <p data-i18n="story_p3">Oktobot is a prototype built from scratch by a solo developer. It's not a polished consumer app. If it works on your device, amazing. If it breaks, <a href="https://github.com/seko121/oktobot/issues" class="story-link">issues are welcome</a>.</p>
+      <p data-i18n="story_p3">Oktobot is a prototype built from scratch by a solo developer. It's not a polished consumer app. If it works on your device, amazing. If it breaks, <a href="https://github.com/seko121/oktobot-support/issues" class="story-link">issues are welcome</a>.</p>
       <p data-i18n="story_p4">The entire codebase is open. Read it, fork it, build on it. That's the point.</p>
     </div>
   </section>
@@ -866,10 +871,10 @@
     <h2 data-i18n="cta_title">Ready to Try AI on Your Phone?</h2>
     <p data-i18n="cta_sub">Download the APK and try the current public build. Local mode needs no account or API key; cloud mode is optional.</p>
     <div class="final-cta-actions">
-      <a href="https://github.com/seko121/oktobot/releases/latest" class="btn btn-primary" target="_blank" rel="noopener" data-goatcounter-click="final-download" data-i18n="cta_download">
+      <a href="https://github.com/seko121/oktobot-releases/releases/latest" class="btn btn-primary" target="_blank" rel="noopener" data-goatcounter-click="final-download" data-i18n="cta_download">
         Download Oktobot
       </a>
-      <a href="https://github.com/seko121/oktobot" class="btn btn-star" target="_blank" rel="noopener" data-goatcounter-click="final-star" data-i18n="cta_star">
+      <a href="https://github.com/seko121/oktobot-releases" class="btn btn-star" target="_blank" rel="noopener" data-goatcounter-click="final-star" data-i18n="cta_star">
         &#11088; Star on GitHub
       </a>
     </div>
@@ -884,14 +889,14 @@
       </div>
       <div class="footer-links">
         <a href="privacy.html">Privacy</a>
-        <a href="https://github.com/seko121/oktobot" target="_blank" rel="noopener">
+        <a href="https://github.com/seko121/oktobot-releases" target="_blank" rel="noopener">
           <svg width="14" height="14" viewBox="0 0 16 16" fill="currentColor" aria-hidden="true">
             <path d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82.64-.18 1.32-.27 2-.27.68 0 1.36.09 2 .27 1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.013 8.013 0 0016 8c0-4.42-3.58-8-8-8z"/>
           </svg>
           GitHub
         </a>
-        <a href="https://github.com/seko121/oktobot/releases/latest" target="_blank" rel="noopener" data-i18n="footer_releases">Releases</a>
-        <a href="https://github.com/seko121/oktobot/blob/main/LICENSE" target="_blank" rel="noopener" data-i18n="footer_license">License</a>
+        <a href="https://github.com/seko121/oktobot-releases/releases/latest" target="_blank" rel="noopener" data-i18n="footer_releases">Releases</a>
+        <a href="https://www.apache.org/licenses/LICENSE-2.0" target="_blank" rel="noopener" data-i18n="footer_license">License</a>
       </div>
     </div>
   </footer>
@@ -955,7 +960,7 @@
         story_title: "The Story Behind Oktobot",
         story_p1: "Gemma 4 launched on a Tuesday. By Thursday I had a working app that uses it to control a phone. Two all-nighters, one person, and a lot of Claude Code.",
         story_p2: "I searched for months before building this. Most open-source phone automation projects I found either depend on cloud LLMs, rely heavily on screenshot vision, or are harder to install and ship. Oktobot focuses on local-first execution against the live accessibility tree, with optional cloud support when needed.",
-        story_p3: "Oktobot is a prototype built from scratch by a solo developer. It\u2019s not a polished consumer app. If it works on your device, amazing. If it breaks, <a href=\"https://github.com/seko121/oktobot/issues\" class=\"story-link\">issues are welcome</a>.",
+        story_p3: "Oktobot is a prototype built from scratch by a solo developer. It\u2019s not a polished consumer app. If it works on your device, amazing. If it breaks, <a href=\"https://github.com/seko121/oktobot-support/issues\" class=\"story-link\">issues are welcome</a>.",
         story_p4: "The entire codebase is open. Read it, fork it, build on it. That\u2019s the point.",
         faq_title: "Frequently Asked Questions",
         faq1_q: "What phones are supported?",
@@ -978,6 +983,86 @@
         cta_star: "\u2B50 Star on GitHub",
         footer_releases: "Releases",
         footer_license: "License"
+      },
+      ar: {
+        nav_download: "حمّل APK",
+        nav_star: "⭐ نجمة على GitHub",
+        hero_title: "هاتفك. ذكاؤك الاصطناعي.<br>بدون سحابة.",
+        hero_sub: "ذكاء اصطناعي يرد تلقائياً على واتساب، ويبحث في يوتيوب، ويفتح البريد، وينفّذ مهام الهاتف. شغّله محلياً على هاتفك، أو اربط نماذج سحابية اختيارية للمهام الأصعب.",
+        hero_download: "حمّل APK",
+        hero_star: "⭐ نجمة على GitHub",
+        hero_note: "Apache 2.0 • ملف APK مباشر • أندرويد 9+ • الوضع المحلي متاح",
+        social_proof: "335 صوتاً مؤيداً على r/LocalLLaMA",
+        demo_interactive_title: "جرّب التطبيق — بدون تحميل",
+        demo_interactive_sub: "تصفّح الواجهة الحقيقية. هكذا يبدو Oktobot على هاتفك.",
+        demo_interactive_hint: "نموذج تفاعلي — اضغط الأزرار، بدّل التبويبات، واستكشف الشاشات",
+        demo_video_title: "شاهد Gemma 4 يتحكم في هاتف",
+        demo_hardware_note: "<strong>ملحوظة:</strong> سُجّلت هذه العروض على هاتف يعمل بالمعالج فقط دون تسريع رسومي. على الهواتف ذات المعالج الرسومي (Pixel 8+ وGalaxy S24 وDimensity 9200+) يكون الأداء أسرع بكثير. أول تشغيل يستغرق نحو 45 ثانية على المعالج، وأقل بكثير على المعالج الرسومي.",
+        demo_card1_title: "إرسال رسالة واتساب بالذكاء الاصطناعي",
+        demo_card2_title: "وضع الرد التلقائي",
+        how_title: "كيف يعمل",
+        step1_title: "ثبّت ملف APK",
+        step1_desc: "ثبّت ملف APK مرة واحدة. الوضع المحلي يحمّل نموذجاً بحجم 2.6 غيغابايت عند أول تشغيل. لا حاجة إلى حساب في الوضع المحلي.",
+        step2_title: "امنح إذن إمكانية الوصول",
+        step2_desc: "إذن واحد فقط. يقرأ Oktobot ما على الشاشة ويتحكم في اللمس والسحب والكتابة.",
+        step3_title: "قل لهاتفك ماذا يفعل",
+        step3_desc: "اكتب بلغة بسيطة. سيتولى الذكاء الاصطناعي اللمسات، ويفتح التطبيق المناسب، وينفّذ المهمة.",
+        usecases_title: "ماذا يستطيع أن يفعل فعلاً؟",
+        usecases_sub: "مهام حقيقية، لا عروض تجريبية. تعمل اليوم.",
+        uc1_title: "رد تلقائي على واتساب",
+        uc1_desc: "راقب رسائل أي جهة اتصال وردّ تلقائياً باستخدام Gemma 4. يقرأ الذكاء الاصطناعي سياق المحادثة، ويولّد الرد، ويرسله. كل ذلك على الجهاز.",
+        tag_offline: "يعمل دون اتصال",
+        uc2_title: "كتابة وإرسال رسائل البريد",
+        uc2_desc: "«اكتب رسالة تقول إنني سأتأخر اليوم». يفتح Oktobot تطبيق البريد، ويملأ نافذة الكتابة، ويكتب رسالتك.",
+        tag_both: "محلي + سحابي",
+        uc3_title: "ابحث عن أي شيء في أي تطبيق",
+        uc3_desc: "«ابحث عن فيديوهات قطط مضحكة على يوتيوب». يفتح الذكاء الاصطناعي التطبيق، ويجد شريط البحث، ويكتب طلبك، وينفّذ البحث.",
+        tag_both2: "محلي + سحابي",
+        uc4_title: "تحكّم في أي تطبيق",
+        uc4_desc: "أرسل الرسائل، وافتح الإعدادات، وتنقّل بين التبويبات، وأغلق النوافذ المنبثقة. ما تستطيع لمسه، يستطيع Oktobot لمسه. يستخدم خدمة إمكانية الوصول الحقيقية في أندرويد، لا لقطات الشاشة.",
+        tag_both3: "محلي + سحابي",
+        testimonials_title: "ماذا يقول الناس",
+        compare_title: "لماذا يهمّ التشغيل المحلي أولاً",
+        compare_sub: "يجمع Oktobot بين التنفيذ على الجهاز، ونماذج سحابية اختيارية، ونسخة عامة مفتوحة المصدر.",
+        cmp_offline: "يعمل دون اتصال",
+        cmp_ai: "مدعوم بالذكاء الاصطناعي",
+        cmp_anyapp: "يتحكم في أي تطبيق",
+        cmp_limited: "محدود",
+        cmp_limited2: "محدود",
+        cmp_free: "مجاني",
+        cmp_noaccount: "لا حاجة إلى حساب",
+        cmp_data: "البيانات تبقى على الجهاز",
+        cmp_natlang: "إدخال بلغة طبيعية",
+        stat_stars: "نجوم GitHub",
+        stat_forks: "نسخ Fork",
+        stat_offline: "يعمل دون اتصال",
+        stat_tools: "أداة مدمجة",
+        story_title: "القصة وراء Oktobot",
+        story_p1: "أُطلق Gemma 4 يوم الثلاثاء. وبحلول يوم الخميس كان لديّ تطبيق يعمل ويستخدمه للتحكم في هاتف. ليلتان دون نوم، وشخص واحد، وكثير من Claude Code.",
+        story_p2: "بحثت لأشهر قبل أن أبني هذا. أغلب مشاريع أتمتة الهاتف مفتوحة المصدر التي وجدتها إما تعتمد على نماذج سحابية، أو على رؤية لقطات الشاشة بكثافة، أو أصعب في التثبيت والإطلاق. يركّز Oktobot على التنفيذ المحلي أولاً مقابل شجرة إمكانية الوصول الحية، مع دعم سحابي اختياري عند الحاجة.",
+        story_p3: "Oktobot نموذج أولي بُني من الصفر على يد مطوّر واحد. ليس تطبيقاً مصقولاً للمستهلكين. إن عمل على جهازك فهذا رائع، وإن تعطّل فـ<a href=\"https://github.com/seko121/oktobot-support/issues\" class=\"story-link\">تقارير المشاكل مرحّب بها</a>.",
+        story_p4: "قاعدة الكود كاملة مفتوحة. اقرأها، وانسخها، وابنِ عليها. هذا هو الهدف.",
+        faq_title: "أسئلة شائعة",
+        faq1_q: "ما الهواتف المدعومة؟",
+        faq1_a: "أندرويد 9+ بمعمارية arm64. يحتاج النموذج 2B إلى نحو 4 غيغابايت من الذاكرة الحرة. الهواتف الاقتصادية تعمل لكن توقّع نحو 45 ثانية إحماء على المعالج. الهواتف الرائدة ذات شرائح الذكاء الاصطناعي (Pixel 8+ وGalaxy S24 وDimensity 9200+) أسرع بكثير مع التسريع الرسومي.",
+        faq2_q: "هل هو مجاني فعلاً؟ ما المقابل؟",
+        faq2_a: "النسخة العامة الحالية مفتوحة المصدر برخصة Apache 2.0 ومتاحة على GitHub. الوضع المحلي لا يتطلب حساباً ولا مفتاح API. قد تتطور الحزم والخدمات المستضافة والمزايا التجارية مع الوقت.",
+        faq3_q: "ما الفرق عن مساعد جوجل؟",
+        faq3_a: "يعمل مساعد جوجل مع مجموعة محدودة من تطبيقات جوجل ويحتاج إلى إنترنت. يتحكم Oktobot في أي تطبيق على هاتفك عبر خدمات إمكانية الوصول ويعمل دون اتصال تماماً. يقرأ عناصر الواجهة الفعلية على الشاشة ويستنتج اللمسات بنفسه.",
+        faq4_q: "هل يعمل دون اتصال؟",
+        faq4_a: "نعم. يعمل الوضع المحلي على الجهاز بعد تحميل النموذج مرة واحدة. يمكن لبعض المزايا أيضاً استخدام نماذج سحابية اختيارية إذا فعّلتها.",
+        faq5_q: "هل بياناتي آمنة؟",
+        faq5_a: "في الوضع المحلي يبقى تنفيذ النموذج على جهازك. إذا فعّلت النماذج السحابية تذهب الطلبات إلى المزوّد الذي تضبطه. الكود المصدري متاح على GitHub للفحص.",
+        faq6_q: "هل أستطيع استخدام نماذج سحابية أيضاً؟",
+        faq6_a: "نعم. يدعم Oktobot أي واجهة API متوافقة مع OpenAI (مثل GPT-4o وClaude وGemini). ضع مفتاحك الخاص في الإعدادات. الوضع السحابي أذكى للمهام المعقدة. تستطيع التبديل بين المحلي والسحابي وسط المحادثة.",
+        faq7_q: "سامسونج يقول إنه برمجية خبيثة؟",
+        faq7_a: "هذا تحذير شائع عند التثبيت من خارج المتجر. كثيراً ما يعلّم سامسونج ملفات APK غير الموقعة المثبتة من خارج متجر Play. النسخة العامة الحالية تُوزّع كملف APK مباشر والكود المصدري متاح على GitHub.",
+        cta_title: "جاهز لتجربة الذكاء الاصطناعي على هاتفك؟",
+        cta_sub: "حمّل ملف APK وجرّب النسخة العامة الحالية. الوضع المحلي لا يحتاج حساباً ولا مفتاح API؛ والوضع السحابي اختياري.",
+        cta_download: "حمّل Oktobot",
+        cta_star: "⭐ نجمة على GitHub",
+        footer_releases: "الإصدارات",
+        footer_license: "الرخصة"
       },
       hi: {
         nav_download: "APK \u0921\u093E\u0909\u0928\u0932\u094B\u0921 \u0915\u0930\u0947\u0902",
@@ -1035,7 +1120,7 @@
         story_title: "Oktobot \u0915\u0940 \u0915\u0939\u093E\u0928\u0940",
         story_p1: "Gemma 4 \u092E\u0902\u0917\u0932\u0935\u093E\u0930 \u0915\u094B launch \u0939\u0941\u0906\u0964 \u0917\u0941\u0930\u0941\u0935\u093E\u0930 \u0924\u0915 \u092E\u0947\u0930\u0947 \u092A\u093E\u0938 \u090F\u0915 working app \u0925\u093E \u091C\u094B \u0909\u0938\u0938\u0947 \u092B\u093C\u094B\u0928 control \u0915\u0930\u0924\u093E \u0925\u093E\u0964 \u0926\u094B \u0930\u093E\u0924\u0947\u0902 \u091C\u093E\u0917\u0915\u0930, \u090F\u0915 \u0905\u0915\u0947\u0932\u093E developer, \u0914\u0930 \u092D\u0930\u092A\u0942\u0930 Claude Code\u0964",
         story_p2: "\u092C\u0928\u093E\u0928\u0947 \u0938\u0947 \u092A\u0939\u0932\u0947 \u092E\u0948\u0902\u0928\u0947 \u092E\u0939\u0940\u0928\u094B\u0902 \u0924\u0915 research \u0915\u0940\u0964 \u091C\u094D\u092F\u093E\u0926\u093E\u0924\u0930 open-source phone automation projects ya to cloud LLM \u092A\u0930 depend \u0915\u0930\u0924\u0947 \u0925\u0947, ya screenshot vision \u092A\u0930 heavy \u0925\u0947, ya install \u0914\u0930 ship \u0915\u0930\u0928\u0947 \u092E\u0947\u0902 \u092E\u0941\u0936\u094D\u0915\u093F\u0932 \u0925\u0947\u0964 Oktobot local-first execution \u092A\u0930 focus \u0915\u0930\u0924\u093E \u0939\u0948, live accessibility tree \u0915\u0947 \u0938\u093E\u0925, aur zarurat padne par optional cloud support bhi deta hai.",
-        story_p3: "Oktobot \u090F\u0915 \u0905\u0915\u0947\u0932\u0947 developer \u0915\u093E \u092C\u0928\u093E\u092F\u093E prototype \u0939\u0948\u0964 \u092F\u0939 polished consumer app \u0928\u0939\u0940\u0902 \u0939\u0948\u0964 \u0906\u092A\u0915\u0947 device \u092A\u0930 \u0915\u093E\u092E \u0915\u0930\u0947 \u0924\u094B \u092C\u0922\u093C\u093F\u092F\u093E\u0964 \u091F\u0942\u091F\u0947 \u0924\u094B <a href=\"https://github.com/seko121/oktobot/issues\" class=\"story-link\">issues welcome \u0939\u0948\u0902</a>\u0964",
+        story_p3: "Oktobot \u090F\u0915 \u0905\u0915\u0947\u0932\u0947 developer \u0915\u093E \u092C\u0928\u093E\u092F\u093E prototype \u0939\u0948\u0964 \u092F\u0939 polished consumer app \u0928\u0939\u0940\u0902 \u0939\u0948\u0964 \u0906\u092A\u0915\u0947 device \u092A\u0930 \u0915\u093E\u092E \u0915\u0930\u0947 \u0924\u094B \u092C\u0922\u093C\u093F\u092F\u093E\u0964 \u091F\u0942\u091F\u0947 \u0924\u094B <a href=\"https://github.com/seko121/oktobot-support/issues\" class=\"story-link\">issues welcome \u0939\u0948\u0902</a>\u0964",
         story_p4: "\u092A\u0942\u0930\u093E codebase open \u0939\u0948\u0964 \u092A\u0922\u093C\u0947\u0902, fork \u0915\u0930\u0947\u0902, \u0907\u0938\u0915\u0947 \u090A\u092A\u0930 \u092C\u0928\u093E\u090F\u0902\u0964 \u092F\u0939\u0940 \u092E\u0915\u0938\u0926 \u0939\u0948\u0964",
         faq_title: "\u0905\u0915\u094D\u0938\u0930 \u092A\u0942\u091B\u0947 \u091C\u093E\u0928\u0947 \u0935\u093E\u0932\u0947 \u0938\u0935\u093E\u0932",
         faq1_q: "\u0915\u094C\u0928 \u0938\u0947 \u092B\u093C\u094B\u0928 support \u0939\u094B\u0924\u0947 \u0939\u0948\u0902?",
@@ -1115,7 +1200,7 @@
         story_title: "Oktobot \u304C\u3067\u304D\u308B\u307E\u3067",
         story_p1: "Gemma 4 \u304C\u706B\u66DC\u65E5\u306B\u30EA\u30EA\u30FC\u30B9\u3055\u308C\u307E\u3057\u305F\u3002\u6728\u66DC\u65E5\u306B\u306F\u3001\u305D\u308C\u3092\u4F7F\u3063\u3066\u30B9\u30DE\u30DB\u3092\u64CD\u4F5C\u3059\u308B\u52D5\u4F5C\u3059\u308B\u30A2\u30D7\u30EA\u304C\u5B8C\u6210\u3057\u3066\u3044\u307E\u3057\u305F\u3002\u4E8C\u6669\u306E\u5FB9\u591C\u3001\u4E00\u4EBA\u306E\u958B\u767A\u8005\u3001\u305D\u3057\u3066\u5927\u91CF\u306E Claude Code \u3067\u3002",
         story_p2: "\u4F5C\u308B\u524D\u306B\u4F55\u30F6\u6708\u3082\u8ABF\u3079\u7D9A\u3051\u307E\u3057\u305F\u3002\u591A\u304F\u306E open-source \u30B9\u30DE\u30DB\u81EA\u52D5\u5316\u30D7\u30ED\u30B8\u30A7\u30AF\u30C8\u306F cloud LLM \u3078\u306E\u4F9D\u5B58\u304C\u3042\u3063\u305F\u308A\u3001screenshot vision \u306B\u91CD\u304F\u4F9D\u5B58\u3057\u3066\u3044\u305F\u308A\u3001\u5C0E\u5165\u3084\u914D\u5E03\u304C\u96E3\u3057\u304B\u3063\u305F\u308A\u3057\u307E\u3057\u305F\u3002Oktobot \u306F live accessibility tree \u3092\u4F7F\u3063\u305F local-first execution \u306B\u7126\u70B9\u3092\u5F53\u3066\u3001\u5FC5\u8981\u306A\u3068\u304D\u3060\u3051 optional cloud support \u3092\u8FFD\u52A0\u3067\u304D\u308B\u3088\u3046\u306B\u3057\u3066\u3044\u307E\u3059\u3002",
-        story_p3: "Oktobot \u306F\u30BD\u30ED\u958B\u767A\u8005\u304C\u30BC\u30ED\u304B\u3089\u4F5C\u3063\u305F\u30D7\u30ED\u30C8\u30BF\u30A4\u30D7\u3067\u3059\u3002\u78E8\u304D\u8FBC\u307E\u308C\u305F\u6D88\u8CBB\u8005\u5411\u3051\u30A2\u30D7\u30EA\u3067\u306F\u3042\u308A\u307E\u305B\u3093\u3002\u3042\u306A\u305F\u306E\u30C7\u30D0\u30A4\u30B9\u3067\u52D5\u3051\u3070\u6700\u9AD8\u3067\u3059\u3002\u52D5\u304B\u306A\u3051\u308C\u3070\u3001<a href=\"https://github.com/seko121/oktobot/issues\" class=\"story-link\">Issue \u3092\u6B53\u8FCE\u3057\u307E\u3059</a>\u3002",
+        story_p3: "Oktobot \u306F\u30BD\u30ED\u958B\u767A\u8005\u304C\u30BC\u30ED\u304B\u3089\u4F5C\u3063\u305F\u30D7\u30ED\u30C8\u30BF\u30A4\u30D7\u3067\u3059\u3002\u78E8\u304D\u8FBC\u307E\u308C\u305F\u6D88\u8CBB\u8005\u5411\u3051\u30A2\u30D7\u30EA\u3067\u306F\u3042\u308A\u307E\u305B\u3093\u3002\u3042\u306A\u305F\u306E\u30C7\u30D0\u30A4\u30B9\u3067\u52D5\u3051\u3070\u6700\u9AD8\u3067\u3059\u3002\u52D5\u304B\u306A\u3051\u308C\u3070\u3001<a href=\"https://github.com/seko121/oktobot-support/issues\" class=\"story-link\">Issue \u3092\u6B53\u8FCE\u3057\u307E\u3059</a>\u3002",
         story_p4: "\u30B3\u30FC\u30C9\u30D9\u30FC\u30B9\u5168\u4F53\u306F\u30AA\u30FC\u30D7\u30F3\u3067\u3059\u3002\u8AAD\u3093\u3067\u3001\u30D5\u30A9\u30FC\u30AF\u3057\u3066\u3001\u305D\u306E\u4E0A\u306B\u69CB\u7BC9\u3057\u3066\u304F\u3060\u3055\u3044\u3002\u305D\u308C\u304C\u3053\u306E\u30D7\u30ED\u30B8\u30A7\u30AF\u30C8\u306E\u76EE\u7684\u3067\u3059\u3002",
         faq_title: "\u3088\u304F\u3042\u308B\u8CEA\u554F",
         faq1_q: "\u3069\u306E\u30B9\u30DE\u30DB\u306B\u5BFE\u5FDC\u3057\u3066\u3044\u307E\u3059\u304B\uFF1F",
@@ -1195,7 +1280,7 @@
         story_title: "Die Geschichte hinter Oktobot",
         story_p1: "Gemma 4 erschien an einem Dienstag. Bis Donnerstag hatte ich eine funktionierende App, die es zur Handysteuerung nutzt. Zwei Nachtschichten, eine Person, viel Claude Code.",
         story_p2: "Ich habe monatelang recherchiert, bevor ich angefangen habe zu bauen. Viele Open-Source-Projekte zur Handyautomatisierung h\u00E4ngen von Cloud-LLMs ab, verlassen sich stark auf Screenshot-Vision oder sind schwer zu installieren und zu verteilen. Oktobot fokussiert sich auf lokale Ausf\u00FChrung gegen den live Accessibility-Tree und bietet optional Cloud-Support, wenn er gebraucht wird.",
-        story_p3: "Oktobot ist ein Prototyp, den ein Solo-Entwickler von Grund auf gebaut hat. Es ist keine ausgefeilte Consumer-App. Wenn es auf deinem Ger\u00E4t funktioniert: super. Wenn es abst\u00FCrzt, sind <a href=\"https://github.com/seko121/oktobot/issues\" class=\"story-link\">Issues willkommen</a>.",
+        story_p3: "Oktobot ist ein Prototyp, den ein Solo-Entwickler von Grund auf gebaut hat. Es ist keine ausgefeilte Consumer-App. Wenn es auf deinem Ger\u00E4t funktioniert: super. Wenn es abst\u00FCrzt, sind <a href=\"https://github.com/seko121/oktobot-support/issues\" class=\"story-link\">Issues willkommen</a>.",
         story_p4: "Der gesamte Code ist offen. Lesen, forken, drauf aufbauen. Das ist der Punkt.",
         faq_title: "H\u00E4ufig gestellte Fragen",
         faq1_q: "Welche Handys werden unterst\u00FCtzt?",
@@ -1275,7 +1360,7 @@
         story_title: "Oktobot \u80CC\u5F8C\u5605\u6545\u4E8B",
         story_p1: "Gemma 4 \u4FC2\u661F\u671F\u4E8C\u767C\u5E03\u5605\u3002\u661F\u671F\u56DB\u6211\u5DF2\u7D93\u6709\u500B\u53EF\u4EE5\u7528 Gemma 4 \u63A7\u5236\u624B\u6A5F\u5605 working app\u3002\u5169\u500B\u901A\u5BB5\u3001\u4E00\u500B\u4EBA\u3001\u52A0\u4E0A\u4E00\u5927\u5806 Claude Code\u3002",
         story_p2: "\u6211\u641E\u54D7\u597D\u5E7E\u500B\u6708\u8CC7\u6599\u5148\u6C7A\u5B9A\u81EA\u5DF1\u5BEB\u3002\u5927\u90E8\u5206 open-source \u624B\u6A5F\u81EA\u52D5\u5316\u9805\u76EE\uFF0C\u4E0D\u662F\u4F9D\u8CF4 cloud LLM\uFF0C\u5C31\u4FC2\u597D\u91CD screenshot vision\uFF0C\u6216\u8005\u5B89\u88DD\u540C\u767C\u4F48\u9580\u6ABB\u8F03\u9AD8\u3002Oktobot \u96C6\u4E2D\u505A local-first execution\uFF0C\u76F4\u63A5\u5C0D\u4F4F live accessibility tree \u8DD1\uFF0C\u5FC5\u8981\u6642\u518D\u52A0 optional cloud support\u3002",
-        story_p3: "Oktobot \u4FC2\u4E00\u500B\u7368\u7ACB\u958B\u767C\u8005\u5F9E\u96F6\u958B\u59CB\u9020\u5605 prototype\u3002\u5514\u4FC2\u6253\u78E8\u597D\u5605\u6D88\u8CBB\u8005\u7522\u54C1\u3002\u5982\u679C\u55BA\u4F60\u90E8\u6A5F\u8DD1\u5F97\u8D77\uFF0C\u597D\u597D\uFF0C\u5982\u679C\u6709\u554F\u984C\uFF0C<a href=\"https://github.com/seko121/oktobot/issues\" class=\"story-link\">\u6B61\u8FCE\u958B issue</a>\u3002",
+        story_p3: "Oktobot \u4FC2\u4E00\u500B\u7368\u7ACB\u958B\u767C\u8005\u5F9E\u96F6\u958B\u59CB\u9020\u5605 prototype\u3002\u5514\u4FC2\u6253\u78E8\u597D\u5605\u6D88\u8CBB\u8005\u7522\u54C1\u3002\u5982\u679C\u55BA\u4F60\u90E8\u6A5F\u8DD1\u5F97\u8D77\uFF0C\u597D\u597D\uFF0C\u5982\u679C\u6709\u554F\u984C\uFF0C<a href=\"https://github.com/seko121/oktobot-support/issues\" class=\"story-link\">\u6B61\u8FCE\u958B issue</a>\u3002",
         story_p4: "\u5B8C\u6574\u4EE3\u78BC\u4FC2\u516C\u958B\u5605\u3002\u96A8\u4FBF\u777E\u3001\u96A8\u4FBF fork\u3001\u96A8\u4FBF\u5728\u4E0A\u9762\u7E7C\u7E8C\u5EFA\u3002\u672C\u4F86\u5C31\u4FC2\u549A\u8A2D\u8A08\u5605\u3002",
         faq_title: "\u5E38\u898B\u554F\u984C",
         faq1_q: "\u652F\u63F4\u54A9\u624B\u6A5F\uFF1F",
@@ -1314,6 +1399,7 @@
       var activeBtn = document.querySelector('[data-lang="' + lang + '"]');
       if (activeBtn) activeBtn.classList.add('active');
       document.documentElement.lang = lang === 'zh' ? 'zh-Hant' : lang;
+      document.documentElement.dir = lang === 'ar' ? 'rtl' : 'ltr';
       localStorage.setItem('sikoclaw-lang', lang);
     }
 
@@ -1322,6 +1408,8 @@
       var saved = localStorage.getItem('sikoclaw-lang');
       if (saved && translations[saved]) {
         switchLang(saved);
+      } else if ((navigator.language || '').toLowerCase().indexOf('ar') === 0) {
+        switchLang('ar');
       }
     })();
 
@@ -1334,7 +1422,7 @@
     })();
 
     // Live GitHub stats
-    fetch('https://api.github.com/repos/seko121/oktobot')
+    fetch('https://api.github.com/repos/seko121/oktobot-releases')
       .then(function(r) { return r.json(); })
       .then(function(d) {
         if (d.stargazers_count) document.getElementById('star-count').textContent = d.stargazers_count.toLocaleString() + '+';
